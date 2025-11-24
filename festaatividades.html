@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades / Ementa</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+    <style>
+        /* Novo visual fornecido pelo utilizador */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body { 
+            background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 50%, #0d1428 100%); 
+            padding: 20px; 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+        }
+        
+        .container { 
+            max-width: 1000px; 
+            margin: 0 auto; 
+            background: rgba(255, 255, 255, 0.97); 
+            padding: 50px; 
+            border-radius: 20px; 
+            box-shadow: 0 20px 60px rgba(0, 100, 200, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+            border: 1px solid rgba(0, 123, 255, 0.3);
+            color: #0d1428; /* texto escuro para legibilidade sobre o fundo claro do container */
+        }
+        
+        .header { 
+            text-align: center; 
+            margin-bottom: 30px; 
+            border-bottom: 3px solid #0052a3; 
+            padding-bottom: 20px;
+        }
+
+        .logo { 
+            max-width: 150px; 
+            margin-bottom: 20px; 
+            display: inline-block;
+        }
+
+        .topnav {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 30px;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .topnav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #0052a3;
+            font-weight: 600;
+            padding: 8px 12px;
+            border-radius: 8px;
+        }
+
+        .topnav a.active {
+            background: rgba(0, 82, 163, 0.12);
+            border: 1px solid rgba(0,82,163,0.18);
+        }
+
+        h1 { 
+            color: #003d7a; 
+            margin-bottom: 15px; 
+            font-size: 3em; 
+            letter-spacing: 3px; 
+            font-weight: 700;
+            text-shadow: 0 2px 10px rgba(0, 82, 163, 0.2);
+            font-family: "Playfair Display", serif;
+        }
+        
+        .subtitle { 
+            color: #0066b3; 
+            font-size: 1.2em; 
+            font-style: italic;
+            font-weight: 300;
+        }
+
+        /* Mantém resto do layout e estilos das atividades (ajustados para cores claras do container) */
+        .layout {
+            display:flex;
+            gap: 22px;
+            align-items:flex-start;
+            margin-top: 18px;
+        }
+        .info {
+            flex: 1;
+            min-width: 220px;
+        }
+        .table-column {
+            width: 640px;
+            margin-left: auto; /* força a coluna da tabela à direita */
+        }
+
+        .activities {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0 12px;
+            font-family: "Montserrat", sans-serif;
+        }
+        .activities thead th {
+            text-align: left;
+            padding: 14px 18px;
+            color: #003d7a;
+            font-weight:700;
+            font-size: 0.95rem;
+            letter-spacing: 0.6px;
+            background: transparent;
+        }
+        .activities tbody tr {
+            background: #f6f9ff;
+            border-radius: 10px;
+            box-shadow: 0 6px 18px rgba(13,20,40,0.06);
+            overflow: hidden;
+            display: table-row;
+        }
+        .activities td {
+            padding: 14px 18px;
+            vertical-align: top;
+            border: none;
+            color: #0d1428;
+        }
+
+        .dia {
+            width: 150px;
+            font-family: "Playfair Display", serif;
+            color: #00305a;
+            font-weight:700;
+            letter-spacing: 0.6px;
+            font-size: 1.04rem;
+        }
+
+        .atividades {
+            background: rgba(0,82,163,0.03);
+            border-radius: 8px;
+            padding: 12px 14px;
+        }
+        .atividades ul {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0,1fr));
+            gap: 8px 16px;
+            font-size: 0.95rem;
+            color: #07203a;
+        }
+        .atividades li::before {
+            content: "•";
+            color: #0052a3;
+            display:inline-block;
+            width:18px;
+            margin-right:6px;
+        }
+
+        /* Responsivo */
+        @media (max-width: 900px) {
+            .layout { flex-direction: column; }
+            .table-column { width: 100%; margin-left: 0; }
+            .atividades ul { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="https://th.bing.com/th/id/R.2d30a0cd531011ae0440130f99baedc8?rik=vRyJl36Zf%2fs7wg&pid=ImgRaw&r=0" class="logo" alt="Logotipo">
+            <h1>🍽️ Ementa da Semana</h1>
+            <p class="subtitle">Escolha o seu prato favorito</p>
+        </div>
+
+        <nav class="topnav">
+            <a href="./ementafesta.html">Menu</a>
+            <a href="./ementafestabebidas.html">Bebidas</a>
+            <a href="./ementafestasobremesas.html">Sobremesas</a>
+            <a class="active" href="./festaatividades.html">Atividades</a>
+            <a href="./festareservas.html">Reservas</a>
+        </nav>
+
+        <div class="layout">
+            <div class="info">
+                <p style="color:rgba(13,20,40,0.8); margin-bottom:12px;">
+                    Seleccione um dia para ver as actividades disponíveis. Temos opções para todas as idades: oficinas, jogos e experiências ao ar livre.
+                </p>
+                <p style="color:rgba(13,20,40,0.65); font-size:0.92rem;"></p>
+                    Dica: muitas actividades exigem inscrição prévia. Reserve com antecedência para garantir lugar nas oficinas mais concorridas.
+                </p>
+            </div>
+
+            <div class="table-column">
+                <table class="activities" aria-label="Atividades da semana">
+                    <thead>
+                        <tr>
+                            <th>Dia</th>
+                            <th>Atividades</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="dia">Segunda-feira</td>
+                            <td class="atividades">
+                                <ul>
+                                    <li>Dança contemporânea</li>
+                                    <li>Jogos ao ar livre</li>
+                                    <li>Oficina de artesanato</li>
+                                    <li>Caça ao tesouro temática</li>
+                                </ul>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="dia">Terça-feira</td>
+                            <td class="atividades">
+                                <ul>
+                                    <li>Teatro intimista</li>
+                                    <li>Esportes em equipa</li>
+                                    <li>Pintura facial criativa</li>
+                                    <li>Contação de histórias</li>
+                                </ul>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="dia">Quarta-feira</td>
+                            <td class="atividades">
+                                <ul>
+                                    <li>Oficina de música</li>
+                                    <li>Brincadeiras aquáticas</li>
+                                    <li>Jogos de tabuleiro</li>
+                                    <li>Atividades de culinária</li>
+                                </ul>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="dia">Quinta-feira</td>
+                            <td class="atividades">
+                                <ul>
+                                    <li>Mini-acampamento</li>
+                                    <li>Corrida de obstáculos</li>
+                                    <li>Oficina de fotografia</li>
+                                    <li>Show de talentos</li>
+                                </ul>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="dia">Sexta-feira</td>
+                            <td class="atividades">
+                                <ul>
+                                    <li>Caça ao tesouro noturna</li>
+                                    <li>Jogos de tabuleiro</li>
+                                    <li>Oficina de culinária</li>
+                                    <li>Apresentação de dança</li>
+                                </ul>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="dia">Sábado</td>
+                            <td class="atividades">
+                                <ul>
+                                    <li>Passeio ao parque</li>
+                                    <li>Oficina de pintura</li>
+                                    <li>Jogos de equipa</li>
+                                    <li>Show de talentos</li>
+                                </ul>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="dia">Domingo</td>
+                            <td class="atividades">
+                                <ul>
+                                    <li>Atividades ao ar livre</li>
+                                    <li>Oficina de artesanato</li>
+                                    <li>Jogos recreativos</li>
+                                    <li>Encerramento com música ao vivo</li>
+                                </ul>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ementa Festa</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body { 
+            background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 50%, #0d1428 100%); 
+            padding: 20px; 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+        }
+        
+        .container { 
+            max-width: 1000px; 
+            margin: 0 auto; 
+            background: rgba(255, 255, 255, 0.97); 
+            padding: 50px; 
+            border-radius: 20px; 
+            box-shadow: 0 20px 60px rgba(0, 100, 200, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+            border: 1px solid rgba(0, 123, 255, 0.3);
+        }
+        
+        .header { 
+            text-align: center; 
+            margin-bottom: 30px; 
+            border-bottom: 3px solid #0052a3; 
+            padding-bottom: 20px;
+        }
+
+        .logo { 
+            max-width: 150px; 
+            margin-bottom: 20px; 
+        }
+
+        .topnav {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+
+        .topnav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #0052a3;
+            font-weight: 600;
+        }
+
+        h1 { 
+            color: #003d7a; 
+            margin-bottom: 15px; 
+            font-size: 3em; 
+            letter-spacing: 3px; 
+            font-weight: 700;
+            text-shadow: 0 2px 10px rgba(0, 82, 163, 0.2);
+        }
+        
+        .subtitle { 
+            color: #0066b3; 
+            font-size: 1.2em; 
+            font-style: italic;
+            font-weight: 300;
+        }
+
+        /* Other styles remain unchanged... */
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="https://th.bing.com/th/id/R.2d30a0cd531011ae0440130f99baedc8?rik=vRyJl36Zf%2fs7wg&pid=ImgRaw&r=0" class="logo" alt="Logotipo">
+            <h1>🍽️ Ementa da Semana</h1>
+            <p class="subtitle">Escolha o seu prato favorito</p>
+        </div>
+
+        <div class="topnav">
+            <a href="./ementafesta.html"> Menu</a>
+            <a href="./ementafestabebidas.html"> Bebidas</a> 
+            <a href="./ementafestasobremesas.html">Sobremesas</a>
+            <a href="./festaatividades.html">Atividades</a>
+            <a href="./festareservas.html">Reservas</a>
+        </div>
+
+        <table>
+            <thead>
+            <tr>
+                <th>Dia</th>
+                <th>Pratos</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td class="dia">Segunda</td>
+                <td>
+                <div class="prato">Entrada</div>
+                <ul><li>Camarão Tigre Salteado</li></ul>
+                <div class="prato">Prato Principal</div>
+                <ul><li>Filet Mignon com Trufa</li></ul>
+                </td>
+            </tr>
+            <tr>
+                <td class="dia">Terça</td>
+                <td>
+                <div class="prato">Entrada</div>
+                <ul><li>Salada Caesar</li></ul>
+                <div class="prato">Prato Principal</div>
+                <ul><li>Frango ao Curry</li></ul>
+                </td>
+            </tr>
+            <tr>
+                <td class="dia">Quarta</td>
+                <td>
+                <div class="prato">Entrada</div>
+                <ul><li>Sopa de Abóbora</li></ul>
+                <div class="prato">Prato Principal</div>
+                <ul><li>Pescada à Brás</li></ul>
+                </td>
+            </tr>
+            <tr>
+                <td class="dia">Quinta</td>
+                <td>
+                <div class="prato">Entrada</div>
+                <ul><li>Bruschetta de Tomate</li></ul>
+                <div class="prato">Prato Principal</div>
+                <ul><li>Espaguete à Carbonara</li></ul>
+                </td>
+            </tr>
+            <tr>
+                <td class="dia">Sexta</td>
+                <td>
+                <div class="prato">Entrada</div>
+                <ul><li>Salada de Quinoa</li></ul>
+                <div class="prato">Prato Principal</div>
+                <ul><li>Pizza Margherita</li></ul>
+                </td>
+            </tr>
+            <tr>
+                <td class="dia">Sábado</td>
+                <td>
+                <div class="prato">Entrada</div>
+                <ul><li>Guacamole com Tortilhas</li></ul>
+                <div class="prato">Prato Principal</div>
+                <ul><li>Costela Assada</li></ul>
+                </td>
+            </tr>
+            <tr>
+                <td class="dia">Domingo</td>
+                <td>
+                <div class="prato">Entrada</div>
+                <ul><li>Salada de Frutas</li></ul>
+                <div class="prato">Prato Principal</div>
+                <ul><li>Lasagna Vegetariana</li></ul>
+                </td>
+            </tr>
+            </tbody>
+        </table>
+
+    </div>
+</body>
+</html>
